@@ -1,0 +1,25 @@
+{
+    "CUSTOM_BASE_PATH": "E:\\IAD1System",
+    "TARGET_PROCESS_KEYWORD": "photos",
+    "REFERENCE_SIZE": {
+        "width": 1919,
+        "height": 1032
+    },
+    "ICON_THRESHOLD": 0.75,
+    "REGIONS": [
+        {
+            "name": "区域1",
+            "x1": 768,
+            "y1": 361,
+            "x2": 1135,
+            "y2": 548
+        },
+        {
+            "name": "区域2",
+            "x1": 768,
+            "y1": 549,
+            "x2": 1135,
+            "y2": 736
+        }
+    ]
+}
